@@ -31,3 +31,7 @@ The documented database-independent version expression for the lab's MySQL and M
 5. Inspect the returned product-list response for the database version string. Displaying the version information satisfies the lab objective.
 
 The exact backend for a generated instance, request path, category value, host, session state, and response markup are not assumed here. The payload is recorded in its documented URL-encoded form rather than expanded into an instance-specific request.
+
+## 4. Python Script
+
+`exploit.py` accepts the authorized lab base URL, sends the `@@version` union payload through the locally configured proxy, and reports a version-like value found in the response. The script is not executed as part of this documentation.

@@ -28,3 +28,7 @@ If the username value closes the quoted string and adds a SQL comment, the remai
 5. The expected result is authentication as the administrator user.
 
 The exact login route, HTTP method, content type, CSRF fields, cookies, and response marker are instance-specific and are intentionally not inferred here.
+
+## 4. Python Script
+
+`exploit.py` accepts the authorized lab URL and username payload, obtains the form token, submits the login request with a placeholder password, and checks whether the response indicates an authenticated session. The script is not executed as part of this documentation.

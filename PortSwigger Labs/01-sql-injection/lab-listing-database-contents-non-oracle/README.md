@@ -48,3 +48,7 @@ For non-Oracle databases, the `information_schema.tables` and `information_schem
 7. Locate the administrator row, take its password, and use the application's normal login function to authenticate as the administrator.
 
 The exact host, HTTP method, complete request path, response markup, table suffixes, and column suffixes are instance-specific. The placeholder names above must not be treated as literal identifiers.
+
+## 4. Python Script
+
+`exploit.py` accepts the authorized lab base URL, enumerates the non-Oracle metadata tables and columns through the reflected category filter, and retrieves the administrator password after discovering the randomized identifiers. The script is not executed as part of this documentation.
