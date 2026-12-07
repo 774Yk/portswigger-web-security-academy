@@ -1,4 +1,4 @@
-# PortSwigger Web Security Academy Walkthroughs
+# PortSwigger Web Security Academy 
 
 A structured collection of detailed English walkthroughs for PortSwigger Web Security Academy labs, organized by vulnerability category. Each lab folder contains a focused explanation and, where appropriate, a minimal Python script.
 
@@ -37,7 +37,7 @@ A structured collection of detailed English walkthroughs for PortSwigger Web Sec
 31. Web cache deception
 32. MCP server vulnerabilities
 
-## Available write-ups
+## Solved Labs 
 
 ### SQL injection
 
