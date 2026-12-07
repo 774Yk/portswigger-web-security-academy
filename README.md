@@ -1,6 +1,6 @@
-# PortSwigger Web Security Academy 
+# PortSwigger Web Security Academy
 
-My personal collection of PortSwigger Web Security Academy labs write-ups and payloads.
+A structured collection of English walkthroughs for PortSwigger Web Security Academy labs, organized by vulnerability category.
 
 ## Vulnerability sections
 
@@ -37,7 +37,7 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 31. Web cache deception
 32. MCP server vulnerabilities
 
-## Solved Labs 
+## Available Lab Write-ups
 
 ### SQL injection
 
@@ -46,3 +46,9 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [SQL injection attack, querying the database type and version on Oracle](PortSwigger%20Labs/01-sql-injection/lab-querying-database-version-oracle/)
 - [SQL injection attack, querying the database type and version on MySQL and Microsoft](PortSwigger%20Labs/01-sql-injection/lab-querying-database-version-mysql-microsoft/)
 - [SQL injection attack, listing the database contents on non-Oracle databases](PortSwigger%20Labs/01-sql-injection/lab-listing-database-contents-non-oracle/)
+
+- [SQL injection attack, listing the database contents on Oracle](PortSwigger%20Labs/01-sql-injection/lab-listing-database-contents-oracle/)
+- [SQL injection UNION attack, determining the number of columns returned by the query](PortSwigger%20Labs/01-sql-injection/lab-determine-number-of-columns/)
+- [SQL injection UNION attack, finding a column containing text](PortSwigger%20Labs/01-sql-injection/lab-find-column-containing-text/)
+- [SQL injection UNION attack, retrieving data from other tables](PortSwigger%20Labs/01-sql-injection/lab-retrieve-data-from-other-tables/)
+- [SQL injection UNION attack, retrieving multiple values in a single column](PortSwigger%20Labs/01-sql-injection/lab-retrieve-multiple-values-in-single-column/)
