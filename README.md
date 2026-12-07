@@ -1,6 +1,6 @@
 # PortSwigger Web Security Academy 
 
-My personal collection of PortSwigger Web Security Academy lab write-ups and payloads.
+My personal collection of PortSwigger Web Security Academy labs write-ups and payloads.
 
 ## Vulnerability sections
 
