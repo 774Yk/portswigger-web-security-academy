@@ -31,4 +31,4 @@ The exact login route, HTTP method, content type, CSRF fields, cookies, and resp
 
 ## 4. Python Script
 
-`exploit.py` accepts the authorized lab URL and username payload, obtains the form token, submits the login request with a placeholder password, and checks whether the response indicates an authenticated session. The script is not executed as part of this documentation.
+`exploit.py` accepts the authorized lab URL and username payload, obtains the form token, submits the login request with a placeholder password, and checks whether the response indicates an authenticated session.

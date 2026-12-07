@@ -51,4 +51,4 @@ The exact host, HTTP method, complete request path, response markup, table suffi
 
 ## 4. Python Script
 
-`exploit.py` accepts the authorized lab base URL, enumerates the non-Oracle metadata tables and columns through the reflected category filter, and retrieves the administrator password after discovering the randomized identifiers. The script is not executed as part of this documentation.
+`exploit.py` accepts the authorized lab base URL, enumerates the non-Oracle metadata tables and columns through the reflected category filter, and retrieves the administrator password after discovering the randomized identifiers.

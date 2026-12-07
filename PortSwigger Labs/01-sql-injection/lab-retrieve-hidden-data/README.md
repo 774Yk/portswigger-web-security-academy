@@ -31,4 +31,4 @@ The exact lab-instance host, full request path, headers, cookies, and response m
 
 ## 4. Python Script
 
-`exploit.py` accepts the authorized lab base URL and the category payload as command-line arguments. It sends the category-filter request through the locally configured proxy and checks the response for an unreleased-product marker. The script is not executed as part of this documentation.
+`exploit.py` accepts the authorized lab base URL and the category payload as command-line arguments. It sends the category-filter request through the locally configured proxy and checks the response for an unreleased-product marker.

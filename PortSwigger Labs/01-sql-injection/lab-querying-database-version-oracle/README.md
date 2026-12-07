@@ -41,4 +41,4 @@ The exact lab host, request path beyond the category-filter location, headers, c
 
 ## 4. Python Script
 
-`exploit.py` accepts the authorized lab base URL, sends the Oracle `V$VERSION` union payload through the locally configured proxy, and extracts an Oracle version string from the response. The script is not executed as part of this documentation.
+`exploit.py` accepts the authorized lab base URL, sends the Oracle `V$VERSION` union payload through the locally configured proxy, and extracts an Oracle version string from the response.

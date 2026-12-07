@@ -34,4 +34,4 @@ The exact backend for a generated instance, request path, category value, host, 
 
 ## 4. Python Script
 
-`exploit.py` accepts the authorized lab base URL, sends the `@@version` union payload through the locally configured proxy, and reports a version-like value found in the response. The script is not executed as part of this documentation.
+`exploit.py` accepts the authorized lab base URL, sends the `@@version` union payload through the locally configured proxy, and reports a version-like value found in the response.
