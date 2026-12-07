@@ -1,6 +1,6 @@
 # PortSwigger Web Security Academy 
 
-A structured collection of detailed English walkthroughs for PortSwigger Web Security Academy labs, organized by vulnerability category. Each lab folder contains a focused explanation and, where appropriate, a minimal Python script.
+My personal collection of PortSwigger Web Security Academy lab write-ups and payloads.
 
 ## Vulnerability sections
 
