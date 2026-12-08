@@ -1,6 +1,6 @@
 # PortSwigger Web Security Academy
 
-A structured collection of English walkthroughs for PortSwigger Web Security Academy labs, organized by vulnerability category.
+My personal collection of PortSwigger Web Security Academy labs write-ups and payloads.
 
 ## Vulnerability sections
 
@@ -37,18 +37,18 @@ A structured collection of English walkthroughs for PortSwigger Web Security Aca
 31. Web cache deception
 32. MCP server vulnerabilities
 
-## Available Lab Write-ups
+## Solved Labs
 
 ### SQL injection
 
-- [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](PortSwigger%20Labs/01-sql-injection/lab-retrieve-hidden-data/)
-- [SQL injection vulnerability allowing login bypass](PortSwigger%20Labs/01-sql-injection/lab-login-bypass/)
-- [SQL injection attack, querying the database type and version on Oracle](PortSwigger%20Labs/01-sql-injection/lab-querying-database-version-oracle/)
-- [SQL injection attack, querying the database type and version on MySQL and Microsoft](PortSwigger%20Labs/01-sql-injection/lab-querying-database-version-mysql-microsoft/)
-- [SQL injection attack, listing the database contents on non-Oracle databases](PortSwigger%20Labs/01-sql-injection/lab-listing-database-contents-non-oracle/)
+- [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](01-sql-injection/lab-retrieve-hidden-data/)
+- [SQL injection vulnerability allowing login bypass](01-sql-injection/lab-login-bypass/)
+- [SQL injection attack, querying the database type and version on Oracle](01-sql-injection/lab-querying-database-version-oracle/)
+- [SQL injection attack, querying the database type and version on MySQL and Microsoft](01-sql-injection/lab-querying-database-version-mysql-microsoft/)
+- [SQL injection attack, listing the database contents on non-Oracle databases](01-sql-injection/lab-listing-database-contents-non-oracle/)
 
-- [SQL injection attack, listing the database contents on Oracle](PortSwigger%20Labs/01-sql-injection/lab-listing-database-contents-oracle/)
-- [SQL injection UNION attack, determining the number of columns returned by the query](PortSwigger%20Labs/01-sql-injection/lab-determine-number-of-columns/)
-- [SQL injection UNION attack, finding a column containing text](PortSwigger%20Labs/01-sql-injection/lab-find-column-containing-text/)
-- [SQL injection UNION attack, retrieving data from other tables](PortSwigger%20Labs/01-sql-injection/lab-retrieve-data-from-other-tables/)
-- [SQL injection UNION attack, retrieving multiple values in a single column](PortSwigger%20Labs/01-sql-injection/lab-retrieve-multiple-values-in-single-column/)
+- [SQL injection attack, listing the database contents on Oracle](01-sql-injection/lab-listing-database-contents-oracle/)
+- [SQL injection UNION attack, determining the number of columns returned by the query](01-sql-injection/lab-determine-number-of-columns/)
+- [SQL injection UNION attack, finding a column containing text](01-sql-injection/lab-find-column-containing-text/)
+- [SQL injection UNION attack, retrieving data from other tables](01-sql-injection/lab-retrieve-data-from-other-tables/)
+- [SQL injection UNION attack, retrieving multiple values in a single column](01-sql-injection/lab-retrieve-multiple-values-in-single-column/)
