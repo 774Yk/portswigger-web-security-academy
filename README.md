@@ -52,3 +52,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [SQL injection UNION attack, finding a column containing text](01-sql-injection/lab-find-column-containing-text/)
 - [SQL injection UNION attack, retrieving data from other tables](01-sql-injection/lab-retrieve-data-from-other-tables/)
 - [SQL injection UNION attack, retrieving multiple values in a single column](01-sql-injection/lab-retrieve-multiple-values-in-single-column/)
+- [Blind SQL injection with conditional responses](01-sql-injection/lab-blind-sql-injection-conditional-responses/)
+- [Blind SQL injection with conditional errors](01-sql-injection/lab-blind-sql-injection-conditional-errors/)
+- [Visible error-based SQL injection](01-sql-injection/lab-visible-error-based-sql-injection/)
+- [Blind SQL injection with time delays](01-sql-injection/lab-blind-sql-injection-time-delays/)
+- [Blind SQL injection with time delays and information retrieval](01-sql-injection/lab-blind-sql-injection-time-delays-information-retrieval/)

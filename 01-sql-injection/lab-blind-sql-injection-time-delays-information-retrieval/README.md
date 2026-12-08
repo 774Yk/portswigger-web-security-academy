@@ -1,0 +1,29 @@
+# Blind SQL injection with time delays and information retrieval
+
+## Lab Information
+- Vulnerability section: SQL injection
+- Difficulty: Practitioner
+- Lab page: https://portswigger.net/web-security/sql-injection/blind/lab-time-delays-info-retrieval
+
+## 1. Lab Objective
+
+Use conditional time delays at the tracking cookie injection point to infer the password of the `administrator` user, then log in to that account.
+
+## 2. Vulnerability Explanation
+
+The application executes the SQL query synchronously but does not expose its results or errors. PostgreSQL's `pg_sleep` function can therefore act as a timing oracle. A `CASE` expression sleeps for ten seconds when a tested condition is true and returns immediately when it is false.
+
+The `users` table can be queried for the administrator account. Testing password length and then one character at a time with `SUBSTRING` turns the timing difference into an information-retrieval channel.
+
+## 3. Solution Walkthrough
+
+1. Identify a request containing `TrackingId` and inject a conditional PostgreSQL expression. First compare true and false conditions, using a ten-second sleep for true and `pg_sleep(0)` for false.
+2. Test `username='administrator'` in a query against `users` to confirm the account through the delayed response.
+3. Test increasing values of `LENGTH(password)>n` until the delay stops, determining the password length.
+4. Test each position with `SUBSTRING(password,position,1)='a` inside the same `CASE` expression. Iterate through lowercase alphanumeric candidates and identify the one that produces the longer response.
+5. Send the requests sequentially so concurrent traffic does not make timing comparisons unreliable. Repeat for every password position.
+6. Use the recovered password to log in as `administrator`.
+
+## 4. Python Script
+
+`exploit.py` iterates through password positions and lowercase alphanumeric candidates. It submits a conditional `pg_sleep` expression through the tracking cookie and treats a response longer than the delay threshold as a matching character. The lab URL, tracking-cookie prefix, and session cookie are command-line values.
