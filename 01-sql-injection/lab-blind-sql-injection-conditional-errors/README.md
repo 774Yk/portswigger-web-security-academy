@@ -18,11 +18,28 @@ A `CASE WHEN` expression can deliberately evaluate `TO_CHAR(1/0)` only when a te
 ## 3. Solution Walkthrough
 
 1. Send the request containing `TrackingId` with an unmatched quote and observe the error. Balance the syntax with two quotes, then use an Oracle expression such as `'||(SELECT '' FROM dual)||'` to confirm the database behavior.
+
+![Lab description](img/lab_description.png)
+
 2. Confirm that `users` exists with a single-row query such as `(SELECT '' FROM users WHERE ROWNUM = 1)`.
 3. Trigger a conditional error with `CASE WHEN (1=1) THEN TO_CHAR(1/0) ELSE '' END`. A false condition should return normally.
 4. Apply the condition to `username='administrator'`, then test increasing values of `LENGTH(password)>n` to determine the password length.
+
+   ![Password length](img/length_of_password.png)
+
 5. Test each position with `SUBSTR(password,position,1)='a` inside the `CASE` expression. Iterate through lowercase alphanumeric candidates and identify the candidate that produces the error response.
+
+   ![Password query](img/brute_force_password_query.png)
+
+   ![Password extraction result](img/brute_force_of_password_result.png)
+
+   An alternative placement puts the character comparison directly in the `CASE WHEN` condition:
+
+   ![Alternative condition placement](img/condition_different_location.png)
+
 6. Use the recovered password to log in as `administrator`.
+
+   ![Expected lab completion state](img/Win.png)
 
 ## 4. Python Script
 
