@@ -57,3 +57,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Visible error-based SQL injection](01-sql-injection/lab-visible-error-based-sql-injection/)
 - [Blind SQL injection with time delays](01-sql-injection/lab-blind-sql-injection-time-delays/)
 - [Blind SQL injection with time delays and information retrieval](01-sql-injection/lab-blind-sql-injection-time-delays-information-retrieval/)
+- [Blind SQL injection with out-of-band interaction](01-sql-injection/lab-blind-sql-injection-out-of-band-interaction/)
+- [Blind SQL injection with out-of-band data exfiltration](01-sql-injection/lab-blind-sql-injection-out-of-band-data-exfiltration/)
+- [SQL injection with filter bypass via XML encoding](01-sql-injection/lab-sql-injection-filter-bypass-xml-encoding/)
+
+### Cross-site scripting
+
+- [Reflected XSS into HTML context with nothing encoded](02-cross-site-scripting/lab-reflected-xss-html-context-nothing-encoded/)
+- [Stored XSS into HTML context with nothing encoded](02-cross-site-scripting/lab-stored-xss-html-context-nothing-encoded/)
