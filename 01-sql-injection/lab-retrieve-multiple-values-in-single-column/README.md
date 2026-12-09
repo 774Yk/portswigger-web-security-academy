@@ -22,5 +22,15 @@ The UNION result reflects only one text-compatible position, so separate usernam
 3. Locate the `administrator:<password>` value in the response and separate the password at the delimiter.
 4. Request the login page in the same session, extract its CSRF token, and submit the administrator username and recovered password through the normal login form.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![credentials](img/credentials.png)
+![db query](img/db_query.png)
+![db used](img/db_used.png)
+![lab description](img/lab_description.png)
+![postgres concat cheatsheet](img/postgres_concat_cheatsheet.png)
+![success](img/success.png)
+
+## 5. Python Script
 `exploit.py` accepts the lab base URL, retrieves the concatenated administrator credential from the reflected UNION result, obtains the login CSRF token, and submits the normal administrator login request.

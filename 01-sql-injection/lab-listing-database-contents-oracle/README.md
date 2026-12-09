@@ -41,5 +41,14 @@ The category filter is injectable and the query results are reflected in the res
 
 6. Use the administrator row and its password with the application’s normal login form.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![found users table](img/found_users_table.png)
+![lab description](img/lab_description.png)
+![success](img/success.png)
+![username and password columns](img/username_and_password_columns.png)
+![username and passwords](img/username_and_passwords.png)
+
+## 5. Python Script
 `exploit.py` accepts the lab base URL, enumerates Oracle table and column metadata through the reflected category filter, extracts the administrator credentials, and submits them to the login form. The URL is supplied as the first command-line argument; the script keeps the randomized table and column names dynamic.

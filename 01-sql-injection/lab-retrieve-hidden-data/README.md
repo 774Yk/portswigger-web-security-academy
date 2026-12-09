@@ -29,6 +29,13 @@ The `released = 1` condition limits the normal response to products that have be
 
 The exact lab-instance host, full request path, headers, cookies, and response markup are instance-specific and are not required to describe the injection logic.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![lab description](img/lab_description.png)
+![result](img/result.png)
+![url encode](img/url_encode.png)
+
+## 5. Python Script
 
 `exploit.py` accepts the authorized lab base URL and the category payload as command-line arguments. It sends the category-filter request through the locally configured proxy and checks the response for an unreleased-product marker.

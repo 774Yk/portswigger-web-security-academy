@@ -49,6 +49,15 @@ For non-Oracle databases, the `information_schema.tables` and `information_schem
 
 The exact host, HTTP method, complete request path, response markup, table suffixes, and column suffixes are instance-specific. The placeholder names above must not be treated as literal identifiers.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![found users table](img/found_users_table.png)
+![lab description](img/lab_description.png)
+![success](img/success.png)
+![username and password columns](img/username_and_password_columns.png)
+![username and passwords](img/username_and_passwords.png)
+
+## 5. Python Script
 
 `exploit.py` accepts the authorized lab base URL, enumerates the non-Oracle metadata tables and columns through the reflected category filter, and retrieves the administrator password after discovering the randomized identifiers.

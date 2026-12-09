@@ -23,5 +23,11 @@ A UNION query is only valid when its SELECT list has the same number of columns 
 
 5. Use that two-column shape for later UNION payloads.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![lab description](img/lab_description.png)
+![success](img/success.png)
+
+## 5. Python Script
 `exploit.py` accepts the lab base URL and sends progressively wider NULL-only UNION probes to the category filter. It reports the first column count whose response does not contain the application error marker.

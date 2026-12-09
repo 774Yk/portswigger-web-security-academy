@@ -29,6 +29,17 @@ If the username value closes the quoted string and adds a SQL comment, the remai
 
 The exact login route, HTTP method, content type, CSRF fields, cookies, and response marker are instance-specific and are intentionally not inferred here.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![inject in password](img/inject_in_password.png)
+![inject in username browser](img/inject_in_username_browser.png)
+![lab description](img/lab_description.png)
+![query string](img/query_string.png)
+![request data username](img/request_data_username.png)
+![success](img/success.png)
+![success banner](img/success_banner.png)
+
+## 5. Python Script
 
 `exploit.py` accepts the authorized lab URL and username payload, obtains the form token, submits the login request with a placeholder password, and checks whether the response indicates an authenticated session.

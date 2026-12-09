@@ -21,6 +21,13 @@ The lab uses PostgreSQL syntax. The `pg_sleep` function pauses query execution f
 2. Append a PostgreSQL sleep expression such as `'||pg_sleep(10)--` to the cookie value.
 3. Submit the request and compare its elapsed time with a normal request. A response taking about ten seconds demonstrates that the injected function executed.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![lab description](img/lab_description.png)
+![request](img/request.png)
+![success](img/success.png)
+
+## 5. Python Script
 
 `exploit.py` sends the time-delay expression through the tracking cookie and reports whether the observed response time exceeds the ten-second threshold. It accepts the lab URL and tracking-cookie prefix as command-line values.

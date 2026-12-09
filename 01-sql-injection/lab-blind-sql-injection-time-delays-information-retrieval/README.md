@@ -24,6 +24,22 @@ The `users` table can be queried for the administrator account. Testing password
 5. Send the requests sequentially so concurrent traffic does not make timing comparisons unreliable. Repeat for every password position.
 6. Use the recovered password to log in as `administrator`.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![columns check](img/columns_check.png)
+![confirm injectable delay](img/confirm_injectable_delay.png)
+![cookie enumerate password](img/cookie_enumerate_password.png)
+![lab description](img/lab_description.png)
+![length of password cookie](img/length_of_password_cookie.png)
+![password length](img/password_length.png)
+![password length new pool](img/password_length_new_pool.png)
+![password length pool issue](img/password_length_pool_issue.png)
+![password result](img/password_result.png)
+![success](img/success.png)
+![table check](img/table_check.png)
+![username check](img/username_check.png)
+
+## 5. Python Script
 
 `exploit.py` iterates through password positions and lowercase alphanumeric candidates. It submits a conditional `pg_sleep` expression through the tracking cookie and treats a response longer than the delay threshold as a matching character. The lab URL, tracking-cookie prefix, and session cookie are command-line values.

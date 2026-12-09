@@ -29,5 +29,13 @@ After the UNION column count is known, each result position may still have a dif
 4. Identify the request that is accepted and reflects the marker. That position is the text-compatible column required by the lab.
 5. Keep the successful marker value in the discovered position; do not alter unrelated query parameters.
 
-## 4. Python Script
+
+## 4. Walkthrough images
+
+![Injected content](img/Injected content.png)
+![lab description](img/lab_description.png)
+![other columns](img/other_columns.png)
+![success](img/success.png)
+
+## 5. Python Script
 `exploit.py` accepts the lab base URL, reads the required marker from the public lab page response, tests each position in the two-column UNION shape, and reports the text-compatible column.
