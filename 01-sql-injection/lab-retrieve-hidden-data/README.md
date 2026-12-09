@@ -22,20 +22,23 @@ The `released = 1` condition limits the normal response to products that have be
 ## 3. Solution Walkthrough
 
 1. Use the request that applies the product-category filter. The vulnerable input is the `category` parameter.
+
+   ![lab description](img/lab_description.png)
+
 2. Replace the category value with `'+OR+1=1--` in its URL-encoded query-string form. The plus signs represent spaces in the request.
+
+   ![url encode](img/url_encode.png)
+
 3. The injected `OR 1=1` expression is always true. The trailing `--` comments out the remainder of the original SQL statement, including the `released = 1` predicate.
 4. Submit the modified request without changing unrelated request data.
 5. The response should include one or more unreleased products, which is the objective of the lab.
 
 The exact lab-instance host, full request path, headers, cookies, and response markup are instance-specific and are not required to describe the injection logic.
 
+   ![result](img/result.png)
 
-## 4. Walkthrough images
 
-![lab description](img/lab_description.png)
-![result](img/result.png)
-![url encode](img/url_encode.png)
 
-## 5. Python Script
+## 4. Python Script
 
 `exploit.py` accepts the authorized lab base URL and the category payload as command-line arguments. It sends the category-filter request through the locally configured proxy and checks the response for an unreleased-product marker.

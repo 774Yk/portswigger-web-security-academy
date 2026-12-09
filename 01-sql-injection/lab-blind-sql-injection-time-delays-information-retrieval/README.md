@@ -18,28 +18,35 @@ The `users` table can be queried for the administrator account. Testing password
 ## 3. Solution Walkthrough
 
 1. Identify a request containing `TrackingId` and inject a conditional PostgreSQL expression. First compare true and false conditions, using a ten-second sleep for true and `pg_sleep(0)` for false.
+
+   ![lab description](img/lab_description.png)
+   ![confirm injectable delay](img/confirm_injectable_delay.png)
+
 2. Test `username='administrator'` in a query against `users` to confirm the account through the delayed response.
+
+   ![table check](img/table_check.png)
+   ![columns check](img/columns_check.png)
+   ![username check](img/username_check.png)
+
 3. Test increasing values of `LENGTH(password)>n` until the delay stops, determining the password length.
+
+   ![length of password cookie](img/length_of_password_cookie.png)
+   ![password length pool issue](img/password_length_pool_issue.png)
+   ![password length new pool](img/password_length_new_pool.png)
+   ![password length](img/password_length.png)
+
 4. Test each position with `SUBSTRING(password,position,1)='a` inside the same `CASE` expression. Iterate through lowercase alphanumeric candidates and identify the one that produces the longer response.
+
+   ![cookie enumerate password](img/cookie_enumerate_password.png)
+   ![password result](img/password_result.png)
+
 5. Send the requests sequentially so concurrent traffic does not make timing comparisons unreliable. Repeat for every password position.
 6. Use the recovered password to log in as `administrator`.
 
+   ![success](img/success.png)
 
-## 4. Walkthrough images
 
-![columns check](img/columns_check.png)
-![confirm injectable delay](img/confirm_injectable_delay.png)
-![cookie enumerate password](img/cookie_enumerate_password.png)
-![lab description](img/lab_description.png)
-![length of password cookie](img/length_of_password_cookie.png)
-![password length](img/password_length.png)
-![password length new pool](img/password_length_new_pool.png)
-![password length pool issue](img/password_length_pool_issue.png)
-![password result](img/password_result.png)
-![success](img/success.png)
-![table check](img/table_check.png)
-![username check](img/username_check.png)
 
-## 5. Python Script
+## 4. Python Script
 
 `exploit.py` iterates through password positions and lowercase alphanumeric candidates. It submits a conditional `pg_sleep` expression through the tracking cookie and treats a response longer than the delay threshold as a matching character. The lab URL, tracking-cookie prefix, and session cookie are command-line values.

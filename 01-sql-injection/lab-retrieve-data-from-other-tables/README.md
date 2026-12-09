@@ -13,6 +13,9 @@ The product-category filter reflects UNION query results. Because the lab expose
 
 ## 3. Solution Walkthrough
 1. Target the `category` parameter and use the known two-column UNION shape.
+
+   ![lab description](img/lab_description.png)
+
 2. Retrieve the administrator row from the credential table:
 
    ```text
@@ -20,15 +23,15 @@ The product-category filter reflects UNION query results. Because the lab expose
    ```
 
 3. Read the administrator password from the reflected response.
+
+   ![credentials](img/credentials.png)
+
 4. Request the login page, preserve its session state, and include the returned CSRF token when submitting the normal login form.
 5. Submit `administrator` and the extracted password. The walkthrough does not require changing the password or modifying any other account.
 
+   ![success](img/success.png)
 
-## 4. Walkthrough images
 
-![credentials](img/credentials.png)
-![lab description](img/lab_description.png)
-![success](img/success.png)
 
-## 5. Python Script
+## 4. Python Script
 `exploit.py` accepts the lab base URL, retrieves the administrator password through the category filter, obtains the login form token in the same session, and submits the administrator login request.

@@ -13,6 +13,9 @@ After the UNION column count is known, each result position may still have a dif
 
 ## 3. Solution Walkthrough
 1. Read the marker string requested by the lab from the page.
+
+   ![lab description](img/lab_description.png)
+
 2. Determine the number of columns with NULL probes. The lab uses two columns, so begin with:
 
    ```text
@@ -26,16 +29,16 @@ After the UNION column count is known, each result position may still have a dif
    ```
 
    Repeat for the second position.
+
+   ![Injected content](img/Injected content.png)
+
 4. Identify the request that is accepted and reflects the marker. That position is the text-compatible column required by the lab.
+
+   ![other columns](img/other_columns.png)
+   ![success](img/success.png)
+
 5. Keep the successful marker value in the discovered position; do not alter unrelated query parameters.
 
 
-## 4. Walkthrough images
-
-![Injected content](img/Injected content.png)
-![lab description](img/lab_description.png)
-![other columns](img/other_columns.png)
-![success](img/success.png)
-
-## 5. Python Script
+## 4. Python Script
 `exploit.py` accepts the lab base URL, reads the required marker from the public lab page response, tests each position in the two-column UNION shape, and reports the text-compatible column.

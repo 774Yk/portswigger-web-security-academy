@@ -18,24 +18,29 @@ The `users` table contains `username` and `password` columns. A scalar subquery 
 ## 3. Solution Walkthrough
 
 1. Identify a request containing the `TrackingId` cookie and preserve the rest of the request.
+
+   ![lab description](img/lab_description.png)
+
 2. Append a true condition such as `' AND '1'='1` to the cookie value. Confirm that the response includes `Welcome back`.
 3. Change the condition to `' AND '1'='2`. The message should disappear, establishing the true and false response states.
 4. Use a subquery such as `(SELECT 'a' FROM users LIMIT 1)='a` to confirm the `users` table, then test for `username='administrator'`.
 5. Test increasing values in `LENGTH(password)>n` until the response changes. This establishes the password length.
+
+   ![length of password](img/length_of_password.png)
+   ![length of password result](img/length_of_password_result.png)
+
 6. Test each character position with a condition shaped like `(SELECT SUBSTRING(password,1,1) FROM users WHERE username='administrator')='a`. Repeat for each position and each lowercase alphanumeric candidate, using the presence of `Welcome back` to identify the matching character.
+
+   ![enumerate password first](img/enumerate_password_first.png)
+   ![enumerate password cluster bomb](img/enumerate_password_cluster_bomb.png)
+   ![enumerate password result](img/enumerate_password_result.png)
+
 7. Use the resulting password to log in as `administrator`.
 
+   ![Win](img/Win.png)
 
-## 4. Walkthrough images
 
-![Win](img/Win.png)
-![enumerate password cluster bomb](img/enumerate_password_cluster_bomb.png)
-![enumerate password first](img/enumerate_password_first.png)
-![enumerate password result](img/enumerate_password_result.png)
-![lab description](img/lab_description.png)
-![length of password](img/length_of_password.png)
-![length of password result](img/length_of_password_result.png)
 
-## 5. Python Script
+## 4. Python Script
 
 `exploit.py` accepts the lab base URL and iterates through password positions and lowercase alphanumeric candidates. It places each candidate in a `TrackingId` condition and treats the `Welcome back` marker as the true response. The URL, session cookie, and tracking-cookie prefix are command-line values so they can be set for the assigned lab instance.

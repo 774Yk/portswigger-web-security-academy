@@ -18,6 +18,9 @@ Oracle requires every `SELECT` statement to have a `FROM` clause. The single-row
 ## 3. Solution Walkthrough
 
 1. Use the product-category filter request. The vulnerable input is the `category` parameter.
+
+   ![lab description](img/lab_description.png)
+
 2. Establish the output shape. The documented solution uses two returned columns, with both columns able to carry text.
 3. Verify the two-column Oracle `UNION` shape with:
 
@@ -35,17 +38,17 @@ Oracle requires every `SELECT` statement to have a `FROM` clause. The single-row
 
    `BANNER` is placed in the first output column and `NULL` in the second so that the injected query retains two columns.
 
+   ![result](img/result.png)
+
+
 5. Read the displayed version-banner value in the response. Displaying that Oracle version information satisfies the lab objective.
 
 The exact lab host, request path beyond the category-filter location, headers, cookies, and any CSRF fields are instance-specific and are not inferred here.
 
+   ![success](img/success.png)
 
-## 4. Walkthrough images
 
-![lab description](img/lab_description.png)
-![result](img/result.png)
-![success](img/success.png)
 
-## 5. Python Script
+## 4. Python Script
 
 `exploit.py` accepts the authorized lab base URL, sends the Oracle `V$VERSION` union payload through the locally configured proxy, and extracts an Oracle version string from the response.

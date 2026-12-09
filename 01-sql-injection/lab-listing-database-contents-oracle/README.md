@@ -13,6 +13,9 @@ The category filter is injectable and the query results are reflected in the res
 
 ## 3. Solution Walkthrough
 1. Send a request through the product-category filter and determine the original query shape. The UNION probes used in this lab return two columns, and Oracle requires a valid source table for each SELECT.
+
+   ![lab description](img/lab_description.png)
+
 2. Confirm the Oracle syntax with a two-column probe such as:
 
    ```text
@@ -27,6 +30,9 @@ The category filter is injectable and the query results are reflected in the res
 
    Inspect the reflected rows and select the table whose name begins with `USERS_`.
 
+   ![found users table](img/found_users_table.png)
+
+
 4. Enumerate that table’s columns with `ALL_TAB_COLUMNS`, substituting the discovered table name:
 
    ```text
@@ -39,16 +45,15 @@ The category filter is injectable and the query results are reflected in the res
    ' UNION SELECT USERNAME_abcdef, PASSWORD_abcdef FROM USERS_abcdef--
    ```
 
+   ![username and password columns](img/username_and_password_columns.png)
+
+
 6. Use the administrator row and its password with the application’s normal login form.
 
+   ![username and passwords](img/username_and_passwords.png)
+   ![success](img/success.png)
 
-## 4. Walkthrough images
 
-![found users table](img/found_users_table.png)
-![lab description](img/lab_description.png)
-![success](img/success.png)
-![username and password columns](img/username_and_password_columns.png)
-![username and passwords](img/username_and_passwords.png)
 
-## 5. Python Script
+## 4. Python Script
 `exploit.py` accepts the lab base URL, enumerates Oracle table and column metadata through the reflected category filter, extracts the administrator credentials, and submits them to the login form. The URL is supplied as the first command-line argument; the script keeps the randomized table and column names dynamic.

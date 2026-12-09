@@ -13,6 +13,9 @@ A UNION query is only valid when its SELECT list has the same number of columns 
 
 ## 3. Solution Walkthrough
 1. Target the `category` parameter in the product filter.
+
+   ![lab description](img/lab_description.png)
+
 2. Inject a UNION SELECT containing one NULL expression and increase the number of NULL expressions one at a time. Terminate the injected statement with a comment marker appropriate to the database syntax.
 3. Compare each response with the normal response. The first request that returns without the application’s server-error response uses the original column count.
 4. In this lab the successful UNION shape contains two columns. A representative probe is:
@@ -21,13 +24,11 @@ A UNION query is only valid when its SELECT list has the same number of columns 
    ' UNION SELECT NULL, NULL--
    ```
 
+   ![success](img/success.png)
+
+
 5. Use that two-column shape for later UNION payloads.
 
 
-## 4. Walkthrough images
-
-![lab description](img/lab_description.png)
-![success](img/success.png)
-
-## 5. Python Script
+## 4. Python Script
 `exploit.py` accepts the lab base URL and sends progressively wider NULL-only UNION probes to the category filter. It reports the first column count whose response does not contain the application error marker.

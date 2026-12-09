@@ -18,6 +18,9 @@ For non-Oracle databases, the `information_schema.tables` and `information_schem
 ## 3. Solution Walkthrough
 
 1. Modify the product-category filter request and target the `category` parameter.
+
+   ![lab description](img/lab_description.png)
+
 2. Confirm the union shape with the documented two-column, text-compatible probe:
 
    ```text
@@ -32,6 +35,9 @@ For non-Oracle databases, the `information_schema.tables` and `information_schem
 
    Inspect the reflected output and identify the table containing user credentials.
 
+   ![found users table](img/found_users_table.png)
+
+
 4. Enumerate the selected table's columns with the following template, replacing `users_abcdef` with the table name discovered in the previous step:
 
    ```text
@@ -39,25 +45,26 @@ For non-Oracle databases, the `information_schema.tables` and `information_schem
    ```
 
 5. Identify the columns containing usernames and passwords. The identifiers are randomized and must come from the metadata response.
+
+   ![username and password columns](img/username_and_password_columns.png)
+
 6. Retrieve the credentials with this template, replacing all placeholders with the discovered names:
 
    ```text
    '+UNION+SELECT+username_abcdef,+password_abcdef+FROM+users_abcdef--
    ```
 
+   ![username and passwords](img/username_and_passwords.png)
+
+
 7. Locate the administrator row, take its password, and use the application's normal login function to authenticate as the administrator.
 
 The exact host, HTTP method, complete request path, response markup, table suffixes, and column suffixes are instance-specific. The placeholder names above must not be treated as literal identifiers.
 
+   ![success](img/success.png)
 
-## 4. Walkthrough images
 
-![found users table](img/found_users_table.png)
-![lab description](img/lab_description.png)
-![success](img/success.png)
-![username and password columns](img/username_and_password_columns.png)
-![username and passwords](img/username_and_passwords.png)
 
-## 5. Python Script
+## 4. Python Script
 
 `exploit.py` accepts the authorized lab base URL, enumerates the non-Oracle metadata tables and columns through the reflected category filter, and retrieves the administrator password after discovering the randomized identifiers.
