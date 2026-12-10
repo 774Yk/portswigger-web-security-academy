@@ -24,6 +24,18 @@ The comment form stores user input and later inserts it into an HTML page withou
 
 HTML-encode comment text at the output context, sanitize any intentionally permitted markup with a strict allowlist, and use a restrictive Content Security Policy.
 
-## 5. Python Script
+## 5. Supporting Images
+
+The `img/` directory contains lab-specific screenshots showing the lab description, comment submission, stored markup, alert result, and success state.
+
+- [Lab description](img/lab_description.png)
+- [Inserted tags](img/insert_tags.png)
+- [Bold comment](img/bold_comment.png)
+- [Alert result](img/alert.png)
+- [Alert box](img/alert_box.png)
+- [Success state](img/success.png)
+- [Application logo](img/logo.png)
+
+## 6. Python Script
 
 `exploit.py` retrieves the post form, extracts the CSRF token, and submits a comment containing the lab payload. It accepts the lab URL as a command-line argument.

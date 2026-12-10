@@ -24,6 +24,18 @@ The search parameter is copied into the response without HTML encoding. Because 
 
 Apply context-appropriate HTML encoding to reflected values and use a restrictive Content Security Policy as a secondary control.
 
-## 5. Python Script
+## 5. Supporting Images
+
+The `img/` directory contains lab-specific screenshots showing the lab description, reflected search value, HTML response, script payload, alert result, and success state.
+
+- [Lab description](img/lab_description.png)
+- [Search term in result](img/search_term_in_result.png)
+- [HTML in response](img/HTML_in_response.png)
+- [Script alert payload](img/script_alert.png)
+- [Alert box](img/alert_box.png)
+- [Success state](img/success.png)
+- [Application logo](img/logo.png)
+
+## 6. Python Script
 
 `exploit.py` submits the reflected search payload. It accepts the lab URL as a command-line argument and keeps the payload and request construction specific to this lab.
