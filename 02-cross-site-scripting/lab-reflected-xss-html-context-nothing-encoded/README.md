@@ -26,15 +26,21 @@ Apply context-appropriate HTML encoding to reflected values and use a restrictiv
 
 ## 5. Supporting Images
 
-The `img/` directory contains lab-specific screenshots showing the lab description, reflected search value, HTML response, script payload, alert result, and success state.
+The `img/` directory contains lab-specific screenshots used directly in this walkthrough.
 
-- [Lab description](img/lab_description.png)
-- [Search term in result](img/search_term_in_result.png)
-- [HTML in response](img/HTML_in_response.png)
-- [Script alert payload](img/script_alert.png)
-- [Alert box](img/alert_box.png)
-- [Success state](img/success.png)
-- [Application logo](img/logo.png)
+![Lab description](img/lab_description.png)
+
+![Search term in result](img/search_term_in_result.png)
+
+![HTML in response](img/HTML_in_response.png)
+
+![Script alert payload](img/script_alert.png)
+
+![Alert box](img/alert_box.png)
+
+![Success state](img/success.png)
+
+![Application logo](img/logo.png)
 
 ## 6. Python Script
 

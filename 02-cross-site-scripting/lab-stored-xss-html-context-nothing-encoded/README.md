@@ -26,15 +26,21 @@ HTML-encode comment text at the output context, sanitize any intentionally permi
 
 ## 5. Supporting Images
 
-The `img/` directory contains lab-specific screenshots showing the lab description, comment submission, stored markup, alert result, and success state.
+The `img/` directory contains lab-specific screenshots used directly in this walkthrough.
 
-- [Lab description](img/lab_description.png)
-- [Inserted tags](img/insert_tags.png)
-- [Bold comment](img/bold_comment.png)
-- [Alert result](img/alert.png)
-- [Alert box](img/alert_box.png)
-- [Success state](img/success.png)
-- [Application logo](img/logo.png)
+![Lab description](img/lab_description.png)
+
+![Inserted tags](img/insert_tags.png)
+
+![Bold comment](img/bold_comment.png)
+
+![Alert result](img/alert.png)
+
+![Alert box](img/alert_box.png)
+
+![Success state](img/success.png)
+
+![Application logo](img/logo.png)
 
 ## 6. Python Script
 
