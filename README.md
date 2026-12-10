@@ -65,3 +65,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 
 - [Reflected XSS into HTML context with nothing encoded](02-cross-site-scripting/lab-reflected-xss-html-context-nothing-encoded/)
 - [Stored XSS into HTML context with nothing encoded](02-cross-site-scripting/lab-stored-xss-html-context-nothing-encoded/)
+
+- [DOM XSS in document.write sink using source location.search](02-cross-site-scripting/lab-dom-xss-document-write-sink/)
+- [DOM XSS in innerHTML sink using source location.search](02-cross-site-scripting/lab-dom-xss-innerhtml-sink/)
+- [DOM XSS in jQuery anchor href attribute sink using location.search source](02-cross-site-scripting/lab-dom-xss-jquery-href-attribute-sink/)
+- [DOM XSS in jQuery selector sink using a hashchange event](02-cross-site-scripting/lab-dom-xss-jquery-selector-hashchange/)
