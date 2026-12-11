@@ -70,3 +70,12 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [DOM XSS in innerHTML sink using source location.search](02-cross-site-scripting/lab-dom-xss-innerhtml-sink/)
 - [DOM XSS in jQuery anchor href attribute sink using location.search source](02-cross-site-scripting/lab-dom-xss-jquery-href-attribute-sink/)
 - [DOM XSS in jQuery selector sink using a hashchange event](02-cross-site-scripting/lab-dom-xss-jquery-selector-hashchange/)
+
+
+### Cross-site request forgery (CSRF)
+
+- [CSRF vulnerability with no defenses](03-cross-site-request-forgery-csrf/lab-csrf-vulnerability-with-no-defenses/)
+- [CSRF where token validation depends on request method](03-cross-site-request-forgery-csrf/lab-csrf-token-validation-request-method/)
+- [CSRF where token validation depends on token being present](03-cross-site-request-forgery-csrf/lab-csrf-token-validation-token-present/)
+- [CSRF where token is not tied to user session](03-cross-site-request-forgery-csrf/lab-csrf-token-not-tied-to-user-session/)
+- [CSRF where token is tied to non-session cookie](03-cross-site-request-forgery-csrf/lab-csrf-token-tied-to-non-session-cookie/)
