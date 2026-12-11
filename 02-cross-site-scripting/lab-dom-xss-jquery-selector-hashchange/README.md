@@ -16,9 +16,21 @@ A hashchange handler uses the URL fragment as a jQuery selector when it searches
 ## 3. Solution Walkthrough
 
 1. Inspect the homepage script and locate the handler that reacts to `hashchange` and passes the fragment to the jQuery selector function.
+
+   ![Hashchange source](img/source.png)
 2. Use a harmless fragment and observe the selector error for a title that does not exist.
+
+   ![Selector error](img/error.png)
 3. Prepare a page on the lab's exploit server that embeds the lab page and changes its fragment after the frame loads. Use an image with an invalid source and an `onerror` handler in the fragment, for example `<img src=x onerror=print()>`.
+
+   ![Hashchange breakpoint](img/breakpoint.png)
+
+   ![Injected image object](img/post.png)
+
+   ![Alert result](img/alert.png)
 4. Deliver the page to the victim so the fragment change invokes the vulnerable handler and the `print()` function runs.
+
+   ![Success state](img/success.png)
 
 ## 4. Prevention
 

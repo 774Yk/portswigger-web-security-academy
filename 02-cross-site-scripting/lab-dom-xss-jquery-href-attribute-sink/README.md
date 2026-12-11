@@ -17,8 +17,14 @@ The feedback page uses a value from `location.search` to set the `href` of the b
 
 1. Open the feedback function and inspect the back link while changing the `returnPath` value.
 2. Confirm that the client-side code copies `returnPath` into the link's `href` attribute.
+
+   ![Client-side href assignment](img/html_source.png)
 3. Set `returnPath` to `javascript:alert(document.cookie)` so the generated link contains a JavaScript URL.
+
+   ![JavaScript URL in the link](img/malicious_html.png)
 4. Follow the back link in a browser and observe the alert containing the document cookie.
+
+   ![Success state](img/success.png)
 
 ## 4. Prevention
 
