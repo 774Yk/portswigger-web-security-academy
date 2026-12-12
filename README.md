@@ -79,3 +79,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [CSRF where token validation depends on token being present](03-cross-site-request-forgery-csrf/lab-csrf-token-validation-token-present/)
 - [CSRF where token is not tied to user session](03-cross-site-request-forgery-csrf/lab-csrf-token-not-tied-to-user-session/)
 - [CSRF where token is tied to non-session cookie](03-cross-site-request-forgery-csrf/lab-csrf-token-tied-to-non-session-cookie/)
+
+### Clickjacking
+
+- [Basic clickjacking with CSRF token protection](04-clickjacking/lab-basic-clickjacking-with-csrf-token-protection/)
+- [Clickjacking with form input data prefilled from a URL parameter](04-clickjacking/lab-clickjacking-with-form-input-data-prefilled-from-a-url-parameter/)
+- [Clickjacking with a frame buster script](04-clickjacking/lab-clickjacking-with-a-frame-buster-script/)
+- [Exploiting clickjacking vulnerability to trigger DOM-based XSS](04-clickjacking/lab-exploiting-clickjacking-vulnerability-to-trigger-dom-based-xss/)
+- [Multistep clickjacking](04-clickjacking/lab-multistep-clickjacking/)
