@@ -16,9 +16,17 @@ Cross-site request forgery (CSRF) occurs when a state-changing endpoint relies o
 ## 3. Solution Walkthrough
 
 1. Compare a POST request containing an invalid `csrf` parameter with a POST request in which the parameter is omitted entirely.
+
+   ![Request without CSRF token](img/request_without_token.png)
 2. The invalid-token request is rejected, but the request without the parameter is accepted because validation is conditional on the parameter being present.
+
+   ![CSRF PoC generator](img/poc_generator.png)
 3. Create an auto-submitting POST form containing only the email field. Do not add a `csrf` input.
+
+   ![Test and deliver exploit](img/test_and_deliver.png)
 4. Store the page in the exploit server and deliver it to the victim.
+
+   ![Lab success](img/success.png)
 The expected result is that the victim's email address is changed and the lab reports the successful outcome. The exact lab host, cookies, response details, and instance-specific values are intentionally left as placeholders.
 
 ## 4. Python Script
