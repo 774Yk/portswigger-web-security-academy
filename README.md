@@ -87,3 +87,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Clickjacking with a frame buster script](04-clickjacking/lab-clickjacking-with-a-frame-buster-script/)
 - [Exploiting clickjacking vulnerability to trigger DOM-based XSS](04-clickjacking/lab-exploiting-clickjacking-vulnerability-to-trigger-dom-based-xss/)
 - [Multistep clickjacking](04-clickjacking/lab-multistep-clickjacking/)
+
+### DOM-based vulnerabilities
+
+- [DOM XSS using web messages](05-dom-based-vulnerabilities/lab-dom-xss-using-web-messages/)
+- [DOM XSS using web messages and a JavaScript URL](05-dom-based-vulnerabilities/lab-dom-xss-web-messages-javascript-url/)
+- [DOM XSS using web messages and JSON.parse](05-dom-based-vulnerabilities/lab-dom-xss-web-messages-json-parse/)
+- [DOM-based open redirection](05-dom-based-vulnerabilities/lab-dom-open-redirection/)
+- [DOM-based cookie manipulation](05-dom-based-vulnerabilities/lab-dom-cookie-manipulation/)
