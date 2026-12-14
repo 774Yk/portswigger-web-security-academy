@@ -95,3 +95,9 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [DOM XSS using web messages and JSON.parse](05-dom-based-vulnerabilities/lab-dom-xss-web-messages-json-parse/)
 - [DOM-based open redirection](05-dom-based-vulnerabilities/lab-dom-open-redirection/)
 - [DOM-based cookie manipulation](05-dom-based-vulnerabilities/lab-dom-cookie-manipulation/)
+
+### Cross-origin resource sharing (CORS)
+
+- [CORS vulnerability with basic origin reflection](06-cross-origin-resource-sharing-cors/lab-basic-origin-reflection/)
+- [CORS vulnerability with trusted null origin](06-cross-origin-resource-sharing-cors/lab-trusted-null-origin/)
+- [CORS vulnerability with trusted insecure protocols](06-cross-origin-resource-sharing-cors/lab-trusted-insecure-protocols/)
