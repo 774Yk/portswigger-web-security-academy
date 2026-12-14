@@ -101,3 +101,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [CORS vulnerability with basic origin reflection](06-cross-origin-resource-sharing-cors/lab-basic-origin-reflection/)
 - [CORS vulnerability with trusted null origin](06-cross-origin-resource-sharing-cors/lab-trusted-null-origin/)
 - [CORS vulnerability with trusted insecure protocols](06-cross-origin-resource-sharing-cors/lab-trusted-insecure-protocols/)
+
+### XML external entity (XXE) injection
+
+- [Exploiting XXE using external entities to retrieve files](07-xml-external-entity-xxe/lab-external-entities-retrieve-files/)
+- [Exploiting XXE to perform SSRF attacks](07-xml-external-entity-xxe/lab-xxe-ssrf/)
