@@ -106,3 +106,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 
 - [Exploiting XXE using external entities to retrieve files](07-xml-external-entity-xxe/lab-external-entities-retrieve-files/)
 - [Exploiting XXE to perform SSRF attacks](07-xml-external-entity-xxe/lab-xxe-ssrf/)
+- [Blind XXE with out-of-band interaction](07-xml-external-entity-xxe/lab-blind-xxe-oob/)
+- [Blind XXE with out-of-band interaction via XML parameter entities](07-xml-external-entity-xxe/lab-blind-xxe-parameter-entities/)
+- [Exploiting blind XXE to exfiltrate data using a malicious external DTD](07-xml-external-entity-xxe/lab-blind-xxe-external-dtd/)
+- [Exploiting blind XXE to retrieve data via error messages](07-xml-external-entity-xxe/lab-blind-xxe-error-messages/)
+- [Exploiting XInclude to retrieve files](07-xml-external-entity-xxe/lab-xinclude-retrieve-files/)
