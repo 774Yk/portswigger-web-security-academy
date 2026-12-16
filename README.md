@@ -111,3 +111,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Exploiting blind XXE to exfiltrate data using a malicious external DTD](07-xml-external-entity-xxe/lab-blind-xxe-external-dtd/)
 - [Exploiting blind XXE to retrieve data via error messages](07-xml-external-entity-xxe/lab-blind-xxe-error-messages/)
 - [Exploiting XInclude to retrieve files](07-xml-external-entity-xxe/lab-xinclude-retrieve-files/)
+- [Exploiting XXE via image file upload](07-xml-external-entity-xxe/lab-xxe-image-file-upload/)
+
+### Server-side request forgery (SSRF)
+
+- [Basic SSRF against the local server](08-server-side-request-forgery-ssrf/lab-basic-ssrf-local-server/)
+- [Basic SSRF against another back-end system](08-server-side-request-forgery-ssrf/lab-basic-ssrf-backend-system/)
+- [SSRF with blacklist-based input filter](08-server-side-request-forgery-ssrf/lab-ssrf-blacklist-filter/)
+- [SSRF with filter bypass via open redirection vulnerability](08-server-side-request-forgery-ssrf/lab-ssrf-open-redirection-bypass/)
