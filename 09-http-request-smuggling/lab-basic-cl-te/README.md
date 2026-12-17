@@ -43,3 +43,6 @@ The back-end consumes the chunked body and leaves `G` attached to the next reque
 ![Smuggled request result](img/4.png)
 
 ![CL.TE framing terminator](img/5.png)
+## 4. Supporting Files
+
+The exploit is performed as a carefully framed HTTP/1.1 request in Burp Repeater. No standalone script is included because the connection state and lab session headers must be controlled interactively.
