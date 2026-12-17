@@ -37,8 +37,3 @@ The stock checker makes server-side requests to attacker-controlled URLs. An int
 ## 4. Python Script
 
 `exploit.py` prints candidate `stockApi` URLs for the internal range. It accepts `--prefix` (default `192.168.0`), `--port` (default `8080`), `--start` (default `1`), `--end` (default `255`), and `--path` (default `/admin`). The script only generates candidate URLs and does not scan or send requests.
-
-## Supporting Files
-
-- `exploit.py` generates the lab-specific internal-host candidates.
-- `img/` contains the walkthrough screenshots embedded above.

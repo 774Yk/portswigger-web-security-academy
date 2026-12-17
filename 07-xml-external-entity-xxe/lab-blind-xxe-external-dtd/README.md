@@ -37,8 +37,3 @@ The application resolves parameter entities but does not show their values. A re
 ## 4. Python Script
 
 `exploit.py` prints the stock-check XML that imports a malicious external DTD. It accepts a required `dtd_url` argument and an optional `--product-id` argument. The script formats only the lab-specific DTD reference; the DTD content itself is supplied separately through the exploit server.
-
-## Supporting Files
-
-- `exploit.py` formats the remote-DTD parameter-entity payload.
-- `img/` contains the walkthrough screenshots embedded above.

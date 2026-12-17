@@ -35,8 +35,3 @@ The stock-check endpoint parses attacker-controlled XML with external entities e
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific XML request body. It accepts an optional `--file` argument, which defaults to `/etc/passwd`, and an optional `--product-id` argument for the surrounding stock-check value. The script only formats the XML payload.
-
-## Supporting Files
-
-- `exploit.py` builds the external-entity XML body for this lab.
-- `img/` contains the walkthrough screenshots embedded above.

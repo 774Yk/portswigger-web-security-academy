@@ -53,8 +53,3 @@ The next screenshot shows the deletion request sent through the exposed administ
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific bypass URLs. It accepts `--loopback` (default `127.1`), `--path` (default `/ADMIN`), and `--username` (default `carlos`). The script only formats the candidate URLs and does not send requests.
-
-## Supporting Files
-
-- `exploit.py` builds the alternate-loopback and case-variant SSRF URLs.
-- `img/` contains the walkthrough screenshots embedded above.

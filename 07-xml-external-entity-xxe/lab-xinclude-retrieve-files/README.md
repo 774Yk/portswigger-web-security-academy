@@ -35,8 +35,3 @@ The client controls only a value inside a larger XML document, so a complete `DO
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific XInclude value. It accepts an optional `--file` argument, defaulting to `/etc/passwd`, and an optional `--element` argument for the surrounding XML element. The script only formats the injected value.
-
-## Supporting Files
-
-- `exploit.py` builds the XInclude file-retrieval payload.
-- `img/` contains the walkthrough screenshots embedded above.

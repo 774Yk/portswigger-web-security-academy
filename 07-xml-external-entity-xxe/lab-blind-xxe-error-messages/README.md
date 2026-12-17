@@ -42,8 +42,3 @@ Although the application does not reflect entity values in a normal response, it
 ## 4. Python Script
 
 `exploit.py` prints the stock-check XML that imports the external DTD. It accepts a required `dtd_url` argument and an optional `--product-id` argument. It does not generate or host the DTD; it formats the lab-specific reference to it.
-
-## Supporting Files
-
-- `exploit.py` formats the external-DTD error-triggering payload.
-- `img/` contains the walkthrough screenshots embedded above.

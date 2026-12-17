@@ -57,8 +57,3 @@ The submitted comment and its rendered avatar are shown in the next image.
 ## 4. Python Script
 
 `exploit.py` writes the lab-specific SVG payload to a local file. It accepts an optional `--output` path, defaulting to `xxe-avatar.svg`, and an optional `--file` path, defaulting to `/etc/hostname`. It does not upload the file or contact a lab host.
-
-## Supporting Files
-
-- `exploit.py` generates the SVG avatar payload.
-- `img/` contains the walkthrough screenshots embedded above.

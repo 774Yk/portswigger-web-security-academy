@@ -34,8 +34,3 @@ The stock-check parser processes external entities but does not reflect their va
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific XML body. It accepts a required `interaction_host` argument and an optional `--product-id` argument. The generated body defines an external entity pointing to the supplied interaction host and references it in the stock-check request.
-
-## Supporting Files
-
-- `exploit.py` formats the out-of-band detection payload.
-- `img/` contains the walkthrough screenshots embedded above.

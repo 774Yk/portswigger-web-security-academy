@@ -55,8 +55,3 @@ The application allows `Origin: null` and also permits credentials. A sandboxed 
 ## 4. Python Script
 
 `exploit.py` prints a lab-specific sandboxed-iframe payload. It accepts two positional arguments: `lab_host`, the target lab origin, and `exploit_server`, the origin that receives the extracted values. The generated HTML creates a null-origin sandbox, requests `/accountDetails` with credentials, parses the JSON response, and sends the values to the exploit server.
-
-## Supporting Files
-
-- `exploit.py` builds the null-origin browser payload without making network requests.
-- `img/` contains the walkthrough screenshots embedded above.

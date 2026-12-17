@@ -37,8 +37,3 @@ The stock-check endpoint resolves external entities and returns their values. De
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific XML request body for a metadata URL. It accepts an optional `--metadata-url` argument, defaulting to `http://169.254.169.254/latest/meta-data/iam/security-credentials/admin`, and an optional `--product-id` argument for the surrounding stock-check value. The script only formats the XML payload.
-
-## Supporting Files
-
-- `exploit.py` builds the XXE-to-SSRF XML body for this lab.
-- `img/` contains the walkthrough screenshots embedded above.

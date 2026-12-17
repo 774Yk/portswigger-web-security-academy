@@ -31,8 +31,3 @@ The parser accepts parameter entities inside the document type declaration even 
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific parameter-entity XML body. It accepts a required `interaction_host` argument. The generated declaration references that host as a parameter entity and expands it during DTD processing.
-
-## Supporting Files
-
-- `exploit.py` formats the parameter-entity detection payload.
-- `img/` contains the walkthrough screenshots embedded above.

@@ -45,8 +45,3 @@ The following image shows the same request after the local-server target is appl
 ## 4. Python Script
 
 `exploit.py` prints the lab-specific `stockApi` values. It accepts `--host`, defaulting to `http://localhost`, and `--username`, defaulting to `carlos`. The script only formats URLs and does not send requests.
-
-## Supporting Files
-
-- `exploit.py` builds the local-admin SSRF URLs.
-- `img/` contains the walkthrough screenshots embedded above.

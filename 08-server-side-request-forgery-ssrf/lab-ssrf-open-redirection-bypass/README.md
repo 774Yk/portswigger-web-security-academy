@@ -61,8 +61,3 @@ The final screenshot shows the deletion request built from the discovered route.
 ## 4. Python Script
 
 `exploit.py` prints the local open-redirect paths used as `stockApi`. It accepts `--internal-host` (default `192.168.0.12:8080`), `--product-id` (default `1`), and `--username` (default `carlos`). The script only formats the redirect URLs and does not send requests.
-
-## Supporting Files
-
-- `exploit.py` builds the lab-specific open-redirect SSRF paths.
-- `img/` contains the walkthrough screenshots embedded above.

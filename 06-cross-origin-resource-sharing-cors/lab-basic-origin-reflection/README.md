@@ -49,8 +49,3 @@ The application reflects the request's `Origin` value in `Access-Control-Allow-O
 ## 4. Python Script
 
 `exploit.py` prints a lab-specific HTML payload. It accepts two positional arguments: `lab_host`, the target lab origin, and `exploit_server`, the origin that receives the extracted values. The generated payload requests `/accountDetails` with credentials, parses the JSON response, and sends the username and API key to the exploit server.
-
-## Supporting Files
-
-- `exploit.py` builds the browser payload for this lab without making network requests.
-- `img/` contains the walkthrough screenshots embedded above.

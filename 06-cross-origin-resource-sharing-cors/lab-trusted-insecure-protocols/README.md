@@ -51,8 +51,3 @@ The HTTPS application trusts a subdomain regardless of whether the origin uses H
 ## 4. Python Script
 
 `exploit.py` prints a lab-specific HTML payload that navigates to the trusted stock subdomain and injects the CORS request through its product parameter. It accepts three positional arguments: `lab_host`, the HTTPS lab origin; `stock_host`, the trusted stock-subdomain origin; and `exploit_server`, the origin that receives the extracted values. The script only formats the payload and does not make network requests.
-
-## Supporting Files
-
-- `exploit.py` builds the trusted-subdomain XSS and CORS payload for this lab.
-- `img/` contains the walkthrough screenshots embedded above.
