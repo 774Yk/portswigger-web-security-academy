@@ -18,13 +18,19 @@ The application blocks familiar localhost representations and a direct `/admin` 
 
    ![Stock-check feature](img/1.png)
 
+The next screenshot shows the control used to submit the stock-check request.
+
    ![Stock-check control](img/2.png)
+
+The original request is shown next before the loopback value is changed.
 
    ![Original request](img/3.png)
 
 2. Confirm that direct `127.0.0.1` or `localhost` requests are rejected.
 
    ![Blocked loopback forms](img/4.png)
+
+The response below shows the blacklist rejecting the direct loopback forms.
 
    ![Blacklist response](img/5.png)
 
@@ -39,6 +45,8 @@ The application blocks familiar localhost representations and a direct `/admin` 
 5. Request `/ADMIN/delete?username=carlos` through `stockApi`.
 
    ![Administration access](img/8.png)
+
+The next screenshot shows the deletion request sent through the exposed administration route.
 
    ![Delete request](img/9.png)
 

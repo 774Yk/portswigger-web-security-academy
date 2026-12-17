@@ -40,6 +40,8 @@ http://localhost%23@stock.weliketoshop.net/admin/delete?username=carlos
 
 ![Delete-user request](img/delete_user.png)
 
+The next image shows the resulting confirmation after the deletion request.
+
 ![Lab success confirmation](img/success.png)
 
 ## 4. Python Script

@@ -18,11 +18,15 @@ The server fetches the URL supplied in the `stockApi` parameter. Because the req
 
    ![Stock-check feature](img/1.png)
 
+The next screenshot shows the stock-check control that sends the identified request.
+
    ![Stock-check control](img/2.png)
 
 2. Intercept the generated request and replace the stock API URL with `http://localhost/admin`.
 
    ![Original stock request](img/3.png)
+
+The following image shows the same request after the local-server target is applied.
 
    ![Local administration request](img/4.png)
 

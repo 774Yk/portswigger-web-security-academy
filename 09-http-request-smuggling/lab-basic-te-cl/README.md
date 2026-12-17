@@ -16,6 +16,8 @@ Send a request to `/` to Repeater, change the method to `POST`, use HTTP/1.1, an
 
 ![Initial TE.CL lab request](img/1.png)
 
+The next screenshot shows the request after it is prepared for manual TE.CL framing.
+
 ![TE.CL request prepared in Repeater](img/2.png)
 
 A short body demonstrates that the terminating `0` can become part of the next request when the two servers disagree about the framing.
@@ -43,6 +45,3 @@ Content-Length: 10
 ![TE.CL smuggling payload](img/4.png)
 
 The back-end interprets the queued request as a method beginning with `GPOST`, satisfying the lab condition.
-## 4. Supporting Files
-
-The exploit is performed as a carefully framed HTTP/1.1 request in Burp Repeater. No standalone script is included because the connection state and lab session headers must be controlled interactively.

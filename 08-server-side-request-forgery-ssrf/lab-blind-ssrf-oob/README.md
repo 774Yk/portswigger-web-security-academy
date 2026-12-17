@@ -26,7 +26,6 @@ The Collaborator client receives traffic from the lab server, confirming that th
 
 ![Collaborator traffic](img/collaborator_traffic.png)
 
-![Lab success confirmation](img/success.png)
-## 4. Supporting Files
+The following image records the successful out-of-band interaction that confirms the server-side fetch.
 
-This lab uses Burp Repeater and Burp Collaborator interactively; no standalone implementation file is included.
+![Lab success confirmation](img/success.png)

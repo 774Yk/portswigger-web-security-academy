@@ -16,6 +16,8 @@ Send a request to `/` to Repeater, change the method to `POST`, switch the reque
 
 ![Initial CL.TE lab request](img/1.png)
 
+The next screenshot shows the same request after it is prepared for HTTP/1.1 framing control.
+
 ![HTTP/1 request prepared in Repeater](img/2.png)
 
 ### Submit the CL.TE payload
@@ -42,7 +44,6 @@ The back-end consumes the chunked body and leaves `G` attached to the next reque
 
 ![Smuggled request result](img/4.png)
 
-![CL.TE framing terminator](img/5.png)
-## 4. Supporting Files
+The final framing image highlights the terminator that closes the chunked body.
 
-The exploit is performed as a carefully framed HTTP/1.1 request in Burp Repeater. No standalone script is included because the connection state and lab session headers must be controlled interactively.
+![CL.TE framing terminator](img/5.png)

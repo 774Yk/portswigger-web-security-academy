@@ -42,7 +42,6 @@ The Collaborator client shows DNS queries containing the result of `whoami`, ide
 
 ![Collaborator interaction containing the username](img/collaborator_showing_username.png)
 
-![Lab success confirmation](img/success.png)
-## 4. Supporting Files
+The final confirmation image shows the lab response after the username is observed.
 
-This lab is carried out with Burp Repeater, Intruder, and Collaborator because the target address and out-of-band token are session-specific. No standalone implementation file is included.
+![Lab success confirmation](img/success.png)

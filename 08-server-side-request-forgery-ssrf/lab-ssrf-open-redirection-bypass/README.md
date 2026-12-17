@@ -18,7 +18,11 @@ The stock checker accepts only local application paths, but a local `nextProduct
 
    ![Stock-check feature](img/1.png)
 
+The lab application and its stock-check control are shown in the next screenshot.
+
    ![Lab application](img/2.png)
+
+The original stock request and application state are shown before inspecting the redirecting route.
 
    ![Original stock request](img/3.png)
 
@@ -26,9 +30,15 @@ The stock checker accepts only local application paths, but a local `nextProduct
 
    ![Stock endpoint](img/4.png)
 
+The following image shows the endpoint response before the redirect route is selected.
+
    ![Next-product control](img/5.png)
 
+The next screenshot shows the control that exposes the redirecting product route.
+
    ![Redirect parameter](img/6.png)
+
+The redirect parameter is visible here before it is adapted for the internal destination.
 
 3. Build the local redirect path with the internal administration destination:
 
@@ -43,6 +53,8 @@ The stock checker accepts only local application paths, but a local `nextProduct
 5. Inspect the internal response for the delete route and update the redirect destination to `/admin/delete?username=carlos`.
 
    ![Delete route](img/9.png)
+
+The final screenshot shows the deletion request built from the discovered route.
 
    ![Final delete request](img/10.png)
 
