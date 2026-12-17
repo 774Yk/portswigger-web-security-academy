@@ -119,3 +119,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Basic SSRF against another back-end system](08-server-side-request-forgery-ssrf/lab-basic-ssrf-backend-system/)
 - [SSRF with blacklist-based input filter](08-server-side-request-forgery-ssrf/lab-ssrf-blacklist-filter/)
 - [SSRF with filter bypass via open redirection vulnerability](08-server-side-request-forgery-ssrf/lab-ssrf-open-redirection-bypass/)
+- [SSRF with whitelist-based input filter](08-server-side-request-forgery-ssrf/lab-ssrf-whitelist-filter/)
+- [Blind SSRF with out-of-band detection](08-server-side-request-forgery-ssrf/lab-blind-ssrf-oob/)
+- [Blind SSRF with Shellshock exploitation](08-server-side-request-forgery-ssrf/lab-blind-ssrf-shellshock/)
+
+### HTTP request smuggling
+
+- [HTTP request smuggling, basic CL.TE vulnerability](09-http-request-smuggling/lab-basic-cl-te/)
+- [HTTP request smuggling, basic TE.CL vulnerability](09-http-request-smuggling/lab-basic-te-cl/)
