@@ -27,7 +27,3 @@ The Collaborator client receives traffic from the lab server, confirming that th
 ![Collaborator traffic](img/collaborator_traffic.png)
 
 ![Lab success confirmation](img/success.png)
-
-## 4. Supporting Files
-
-This lab uses Burp Repeater and Burp Collaborator interactively; no standalone implementation file is included.

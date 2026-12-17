@@ -43,7 +43,3 @@ Content-Length: 10
 ![TE.CL smuggling payload](img/4.png)
 
 The back-end interprets the queued request as a method beginning with `GPOST`, satisfying the lab condition.
-
-## 4. Supporting Files
-
-The exploit is performed as a carefully framed HTTP/1.1 request in Burp Repeater. No standalone script is included because the connection state and lab session headers must be controlled interactively.
