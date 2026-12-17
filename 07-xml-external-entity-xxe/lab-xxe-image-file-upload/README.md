@@ -22,6 +22,8 @@ The avatar pipeline processes SVG as XML. If external entities remain enabled, a
 
    ![Avatar upload request](img/2.png)
 
+The following image shows the multipart avatar data that is sent with the upload request.
+
    ![Multipart avatar data](img/3.png)
 
 3. Use an SVG document with an external entity for `/etc/hostname`:
@@ -40,11 +42,15 @@ The avatar pipeline processes SVG as XML. If external entities remain enabled, a
 
    ![Processed avatar response](img/5.png)
 
+The next screenshot shows the response after the server processes the uploaded SVG.
+
    ![Comment response](img/6.png)
 
 5. View the comment and read the hostname rendered in the uploaded image.
 
    ![Hostname rendered in the avatar](img/7.png)
+
+The submitted comment and its rendered avatar are shown in the next image.
 
    ![Submitted comment result](img/8.png)
 
