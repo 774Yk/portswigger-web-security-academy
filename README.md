@@ -127,3 +127,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 
 - [HTTP request smuggling, basic CL.TE vulnerability](09-http-request-smuggling/lab-basic-cl-te/)
 - [HTTP request smuggling, basic TE.CL vulnerability](09-http-request-smuggling/lab-basic-te-cl/)
+- [HTTP request smuggling, obfuscating the TE header](09-http-request-smuggling/lab-obfuscating-te-header/)
+- [HTTP request smuggling, confirming a CL.TE vulnerability via differential responses](09-http-request-smuggling/lab-confirming-cl-te-differential/)
+- [HTTP request smuggling, confirming a TE.CL vulnerability via differential responses](09-http-request-smuggling/lab-confirming-te-cl-differential/)
+- [Exploiting HTTP request smuggling to bypass front-end security controls, CL.TE vulnerability](09-http-request-smuggling/lab-bypass-front-end-cl-te/)
+- [Exploiting HTTP request smuggling to bypass front-end security controls, TE.CL vulnerability](09-http-request-smuggling/lab-bypass-front-end-te-cl/)
