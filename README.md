@@ -145,3 +145,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 
 - [OS command injection, simple case](10-os-command-injection/lab-simple-case/)
 - [Blind OS command injection with time delays](10-os-command-injection/lab-blind-time-delays/)
+
+### Server-side template injection
+
+- [Basic server-side template injection](11-server-side-template-injection/lab-server-side-template-injection-basic/)
+- [Basic server-side template injection (code context)](11-server-side-template-injection/lab-server-side-template-injection-basic-code-context/)
+- [Server-side template injection using documentation](11-server-side-template-injection/lab-server-side-template-injection-using-documentation/)
+- [Server-side template injection in an unknown language with a documented exploit](11-server-side-template-injection/lab-server-side-template-injection-in-an-unknown-language-with-a-documented-exploit/)
+- [Server-side template injection with information disclosure via user-supplied objects](11-server-side-template-injection/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects/)
