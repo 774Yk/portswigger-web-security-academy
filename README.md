@@ -126,9 +126,22 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 ### HTTP request smuggling
 
 - [HTTP request smuggling, basic CL.TE vulnerability](09-http-request-smuggling/lab-basic-cl-te/)
+- [Exploiting HTTP request smuggling to reveal front-end request rewriting](09-http-request-smuggling/lab-front-end-request-rewriting/)
+- [Exploiting HTTP request smuggling to capture other users' requests](09-http-request-smuggling/lab-capture-victim-requests/)
+- [Exploiting HTTP request smuggling to deliver reflected XSS](09-http-request-smuggling/lab-deliver-reflected-xss/)
+- [Response queue poisoning via H2.TE request smuggling](09-http-request-smuggling/lab-response-queue-poisoning-h2-te/)
+- [H2.CL request smuggling](09-http-request-smuggling/lab-h2-cl/)
+- [HTTP/2 request smuggling via CRLF injection](09-http-request-smuggling/lab-http2-crlf-injection/)
+- [HTTP/2 request splitting via CRLF injection](09-http-request-smuggling/lab-http2-request-splitting-crlf/)
+- [CL.0 request smuggling](09-http-request-smuggling/lab-cl-0/)
 - [HTTP request smuggling, basic TE.CL vulnerability](09-http-request-smuggling/lab-basic-te-cl/)
 - [HTTP request smuggling, obfuscating the TE header](09-http-request-smuggling/lab-obfuscating-te-header/)
 - [HTTP request smuggling, confirming a CL.TE vulnerability via differential responses](09-http-request-smuggling/lab-confirming-cl-te-differential/)
 - [HTTP request smuggling, confirming a TE.CL vulnerability via differential responses](09-http-request-smuggling/lab-confirming-te-cl-differential/)
 - [Exploiting HTTP request smuggling to bypass front-end security controls, CL.TE vulnerability](09-http-request-smuggling/lab-bypass-front-end-cl-te/)
 - [Exploiting HTTP request smuggling to bypass front-end security controls, TE.CL vulnerability](09-http-request-smuggling/lab-bypass-front-end-te-cl/)
+
+### OS command injection
+
+- [OS command injection, simple case](10-os-command-injection/lab-simple-case/)
+- [Blind OS command injection with time delays](10-os-command-injection/lab-blind-time-delays/)
