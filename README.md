@@ -153,3 +153,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Server-side template injection using documentation](11-server-side-template-injection/lab-server-side-template-injection-using-documentation/)
 - [Server-side template injection in an unknown language with a documented exploit](11-server-side-template-injection/lab-server-side-template-injection-in-an-unknown-language-with-a-documented-exploit/)
 - [Server-side template injection with information disclosure via user-supplied objects](11-server-side-template-injection/lab-server-side-template-injection-with-information-disclosure-via-user-supplied-objects/)
+
+### Path traversal
+
+- [File path traversal, simple case](12-path-traversal/lab-file-path-traversal-simple-case/)
+- [File path traversal, traversal sequences blocked with absolute path bypass](12-path-traversal/lab-file-path-traversal-absolute-path-bypass/)
+- [File path traversal, traversal sequences stripped non-recursively](12-path-traversal/lab-file-path-traversal-sequences-stripped-non-recursively/)
+- [File path traversal, traversal sequences stripped with superfluous URL-decode](12-path-traversal/lab-file-path-traversal-superfluous-url-decode/)
+- [File path traversal, validation of start of path](12-path-traversal/lab-file-path-traversal-validate-start-of-path/)
