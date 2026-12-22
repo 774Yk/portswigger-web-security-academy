@@ -161,3 +161,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [File path traversal, traversal sequences stripped non-recursively](12-path-traversal/lab-file-path-traversal-sequences-stripped-non-recursively/)
 - [File path traversal, traversal sequences stripped with superfluous URL-decode](12-path-traversal/lab-file-path-traversal-superfluous-url-decode/)
 - [File path traversal, validation of start of path](12-path-traversal/lab-file-path-traversal-validate-start-of-path/)
+- [File path traversal, validation of file extension with null byte bypass](12-path-traversal/lab-file-path-traversal-null-byte-bypass/)
+
+### Access control vulnerabilities
+
+- [Unprotected admin functionality](13-access-control-vulnerabilities/lab-unprotected-admin-functionality/)
+- [Unprotected admin functionality with unpredictable URL](13-access-control-vulnerabilities/lab-unprotected-admin-unpredictable-url/)
+- [User role controlled by request parameter](13-access-control-vulnerabilities/lab-user-role-request-parameter/)
+- [User role can be modified in user profile](13-access-control-vulnerabilities/lab-user-role-profile/)
