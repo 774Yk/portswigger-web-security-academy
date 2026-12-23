@@ -169,3 +169,9 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Unprotected admin functionality with unpredictable URL](13-access-control-vulnerabilities/lab-unprotected-admin-unpredictable-url/)
 - [User role controlled by request parameter](13-access-control-vulnerabilities/lab-user-role-request-parameter/)
 - [User role can be modified in user profile](13-access-control-vulnerabilities/lab-user-role-profile/)
+
+- [User ID controlled by request parameter](13-access-control-vulnerabilities/lab-user-id-request-parameter/)
+- [User ID controlled by request parameter, with unpredictable user IDs](13-access-control-vulnerabilities/lab-user-id-unpredictable/)
+- [User ID controlled by request parameter with data leakage in redirect](13-access-control-vulnerabilities/lab-user-id-redirect-leakage/)
+- [User ID controlled by request parameter with password disclosure](13-access-control-vulnerabilities/lab-user-id-password-disclosure/)
+- [Insecure direct object references](13-access-control-vulnerabilities/lab-insecure-direct-object-references/)
