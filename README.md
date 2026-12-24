@@ -175,3 +175,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [User ID controlled by request parameter with data leakage in redirect](13-access-control-vulnerabilities/lab-user-id-redirect-leakage/)
 - [User ID controlled by request parameter with password disclosure](13-access-control-vulnerabilities/lab-user-id-password-disclosure/)
 - [Insecure direct object references](13-access-control-vulnerabilities/lab-insecure-direct-object-references/)
+- [URL-based access control can be circumvented](13-access-control-vulnerabilities/lab-url-based-access-control/)
+- [Method-based access control can be circumvented](13-access-control-vulnerabilities/lab-method-based-access-control/)
+- [Multi-step process with no access control on one step](13-access-control-vulnerabilities/lab-multi-step-access-control/)
+- [Referer-based access control](13-access-control-vulnerabilities/lab-referer-based-access-control/)
+
+### Authentication
+
+- [Username enumeration via different responses](14-authentication/lab-username-enumeration-different-responses/)
