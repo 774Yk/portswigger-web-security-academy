@@ -183,3 +183,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 ### Authentication
 
 - [Username enumeration via different responses](14-authentication/lab-username-enumeration-different-responses/)
+- [2FA simple bypass](14-authentication/lab-2fa-simple-bypass/)
+- [Password reset broken logic](14-authentication/lab-password-reset-broken-logic/)
+- [Username enumeration via subtly different responses](14-authentication/lab-username-enumeration-subtle-responses/)
+- [Username enumeration via response timing](14-authentication/lab-username-enumeration-response-timing/)
+- [Broken brute-force protection, IP block](14-authentication/lab-broken-brute-force-ip-block/)
