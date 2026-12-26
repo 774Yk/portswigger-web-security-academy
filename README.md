@@ -188,3 +188,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Username enumeration via subtly different responses](14-authentication/lab-username-enumeration-subtle-responses/)
 - [Username enumeration via response timing](14-authentication/lab-username-enumeration-response-timing/)
 - [Broken brute-force protection, IP block](14-authentication/lab-broken-brute-force-ip-block/)
+- [Username enumeration via account lock](14-authentication/lab-username-enumeration-account-lock/)
+- [2FA broken logic](14-authentication/lab-2fa-broken-logic/)
+- [Brute-forcing a stay-logged-in cookie](14-authentication/lab-stay-logged-in-cookie/)
+- [Offline password cracking](14-authentication/lab-offline-password-cracking/)
+- [Password reset poisoning via middleware](14-authentication/lab-password-reset-poisoning-middleware/)
