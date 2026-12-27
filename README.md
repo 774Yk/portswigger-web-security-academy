@@ -193,3 +193,14 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Brute-forcing a stay-logged-in cookie](14-authentication/lab-stay-logged-in-cookie/)
 - [Offline password cracking](14-authentication/lab-offline-password-cracking/)
 - [Password reset poisoning via middleware](14-authentication/lab-password-reset-poisoning-middleware/)
+- [Password brute-force via password change](14-authentication/lab-password-brute-force-password-change/)
+
+### WebSockets
+
+- [Manipulating WebSocket messages to exploit vulnerabilities](15-websockets/lab-manipulating-websocket-messages/)
+- [Manipulating the WebSocket handshake to exploit vulnerabilities](15-websockets/lab-manipulating-websocket-handshake/)
+- [Cross-site WebSocket hijacking](15-websockets/lab-cross-site-websocket-hijacking/)
+
+### Web cache poisoning
+
+- [Web cache poisoning with an unkeyed header](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-header/)
