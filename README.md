@@ -204,3 +204,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 ### Web cache poisoning
 
 - [Web cache poisoning with an unkeyed header](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-header/)
+- [Web cache poisoning with an unkeyed cookie](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-cookie/)
+- [Web cache poisoning with multiple headers](16-web-cache-poisoning/lab-web-cache-poisoning-multiple-headers/)
+- [Targeted web cache poisoning using an unknown header](16-web-cache-poisoning/lab-targeted-web-cache-poisoning-unknown-header/)
+- [Web cache poisoning via an unkeyed query string](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-query-string/)
+- [Web cache poisoning via an unkeyed query parameter](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-query-parameter/)
