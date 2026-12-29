@@ -209,3 +209,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Targeted web cache poisoning using an unknown header](16-web-cache-poisoning/lab-targeted-web-cache-poisoning-unknown-header/)
 - [Web cache poisoning via an unkeyed query string](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-query-string/)
 - [Web cache poisoning via an unkeyed query parameter](16-web-cache-poisoning/lab-web-cache-poisoning-unkeyed-query-parameter/)
+- [Parameter cloaking](16-web-cache-poisoning/lab-parameter-cloaking/)
+- [Web cache poisoning via a fat GET request](16-web-cache-poisoning/lab-web-cache-poisoning-fat-get-request/)
+- [URL normalization](16-web-cache-poisoning/lab-url-normalization/)
+
+### Insecure deserialization
+
+- [Modifying serialized objects](17-insecure-deserialization/lab-modifying-serialized-objects/)
+- [Modifying serialized data types](17-insecure-deserialization/lab-modifying-serialized-data-types/)
