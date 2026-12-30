@@ -217,3 +217,6 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 
 - [Modifying serialized objects](17-insecure-deserialization/lab-modifying-serialized-objects/)
 - [Modifying serialized data types](17-insecure-deserialization/lab-modifying-serialized-data-types/)
+- [Using application functionality to exploit insecure deserialization](17-insecure-deserialization/lab-using-application-functionality/)
+- [Arbitrary object injection in PHP](17-insecure-deserialization/lab-arbitrary-object-injection-php/)
+- [Exploiting Java deserialization with Apache Commons](17-insecure-deserialization/lab-exploiting-java-deserialization-apache-commons/)
