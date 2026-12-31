@@ -220,3 +220,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Using application functionality to exploit insecure deserialization](17-insecure-deserialization/lab-using-application-functionality/)
 - [Arbitrary object injection in PHP](17-insecure-deserialization/lab-arbitrary-object-injection-php/)
 - [Exploiting Java deserialization with Apache Commons](17-insecure-deserialization/lab-exploiting-java-deserialization-apache-commons/)
+- [Exploiting PHP deserialization with a pre-built gadget chain](17-insecure-deserialization/lab-exploiting-php-deserialization-prebuilt-gadget-chain/)
+- [Exploiting Ruby deserialization using a documented gadget chain](17-insecure-deserialization/lab-exploiting-ruby-deserialization-documented-gadget-chain/)
+
+### Information disclosure
+
+- [Information disclosure in error messages](18-information-disclosure/lab-information-disclosure-error-messages/)
+- [Information disclosure on debug page](18-information-disclosure/lab-information-disclosure-debug-page/)
+- [Source code disclosure via backup files](18-information-disclosure/lab-source-code-disclosure-backup-files/)
