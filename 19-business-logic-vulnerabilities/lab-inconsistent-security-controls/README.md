@@ -37,6 +37,12 @@ Key procedure:
 - Access `/admin` after the email change.
 - Delete Carlos from the admin panel.
 
-## 4. Implementation note
+## 4. Exploit
 
-A standalone `exploit.py` is included because an approved reference implementation is available. It was syntax-checked only and was not executed.
+شغّل الملف بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. يسجّل السكربت مستخدمًا، ويغيّر بريده إلى نطاق الموظفين، ثم يحاول الوصول إلى لوحة الإدارة وحذف Carlos:
+
+```bash
+python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
+```
+
+إذا كنت تستخدم Burp Suite، عدّل إعدادات الـ proxy داخل الملف عند الحاجة. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.

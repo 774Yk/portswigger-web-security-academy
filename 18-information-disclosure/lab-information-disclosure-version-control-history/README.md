@@ -41,6 +41,12 @@ Key procedure:
 - Restore or read the earlier version of `admin.conf` and recover the password.
 - Log in as the administrator and delete Carlos.
 
-## 4. Implementation note
+## 4. Exploit
 
-A standalone `exploit.py` is included because an approved reference implementation is available. It was syntax-checked only and was not executed.
+شغّل الملف على Linux بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. ينزّل السكربت مجلد `.git`، يستخرج كلمة مرور المسؤول من السجل، ثم يحاول تسجيل الدخول وحذف Carlos:
+
+```bash
+python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
+```
+
+قد تحتاج إلى WSL على Windows، كما يمكن تعديل إعدادات الـ proxy داخل الملف عند استخدام Burp Suite. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.

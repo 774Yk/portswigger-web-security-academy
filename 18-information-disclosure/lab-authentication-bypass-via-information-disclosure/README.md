@@ -33,6 +33,12 @@ Key procedure:
 - Request `/admin` with the header set to `127.0.0.1`.
 - Request `/admin/delete?username=carlos` with the same header.
 
-## 4. Implementation note
+## 4. Exploit
 
-A standalone `exploit.py` is included because an approved reference implementation is available. It was syntax-checked only and was not executed.
+شغّل الملف بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. يستعمل السكربت العنوان لإرسال طلب الحذف مع ترويسة تجاوز المصادقة:
+
+```bash
+python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
+```
+
+إذا كنت تستخدم Burp Suite، عدّل إعدادات الـ proxy داخل الملف عند الحاجة. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.
