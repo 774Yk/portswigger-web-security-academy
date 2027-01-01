@@ -228,3 +228,11 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Information disclosure in error messages](18-information-disclosure/lab-information-disclosure-error-messages/)
 - [Information disclosure on debug page](18-information-disclosure/lab-information-disclosure-debug-page/)
 - [Source code disclosure via backup files](18-information-disclosure/lab-source-code-disclosure-backup-files/)
+- [Authentication bypass via information disclosure](18-information-disclosure/lab-authentication-bypass-via-information-disclosure/)
+- [Information disclosure in version control history](18-information-disclosure/lab-information-disclosure-version-control-history/)
+
+### Business logic vulnerabilities
+
+- [Excessive trust in client-side controls](19-business-logic-vulnerabilities/lab-excessive-trust-client-side-controls/)
+- [High-level logic vulnerability](19-business-logic-vulnerabilities/lab-high-level-logic-vulnerability/)
+- [Inconsistent security controls](19-business-logic-vulnerabilities/lab-inconsistent-security-controls/)
