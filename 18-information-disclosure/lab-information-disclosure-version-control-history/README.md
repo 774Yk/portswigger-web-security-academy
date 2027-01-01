@@ -43,10 +43,10 @@ Key procedure:
 
 ## 4. Exploit
 
-شغّل الملف على Linux بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. ينزّل السكربت مجلد `.git`، يستخرج كلمة مرور المسؤول من السجل، ثم يحاول تسجيل الدخول وحذف Carlos:
+On Linux, install the dependencies and run the script with the lab URL as an argument. The script downloads the `.git` directory, extracts the administrator password from the history, then attempts to log in and delete Carlos:
 
 ```bash
 python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
 ```
 
-قد تحتاج إلى WSL على Windows، كما يمكن تعديل إعدادات الـ proxy داخل الملف عند استخدام Burp Suite. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.
+You may need WSL on Windows. You can also adjust the proxy settings in the file when using Burp Suite. The script was not executed and no lab requests were sent during documentation.

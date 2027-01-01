@@ -39,10 +39,10 @@ Key procedure:
 
 ## 4. Exploit
 
-شغّل الملف بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. يسجّل السكربت مستخدمًا، ويغيّر بريده إلى نطاق الموظفين، ثم يحاول الوصول إلى لوحة الإدارة وحذف Carlos:
+Install the dependencies, then run the script with the lab URL as an argument. The script registers a user, changes its email to the employee domain, and attempts to access the admin panel and delete Carlos:
 
 ```bash
 python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
 ```
 
-إذا كنت تستخدم Burp Suite، عدّل إعدادات الـ proxy داخل الملف عند الحاجة. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.
+If you use Burp Suite, adjust the proxy settings in the file when needed. The script was not executed and no lab requests were sent during documentation.

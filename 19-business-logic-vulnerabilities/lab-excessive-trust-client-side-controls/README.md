@@ -30,10 +30,10 @@ Key procedure:
 
 ## 4. Exploit
 
-شغّل الملف بعد تثبيت الاعتماديات، ثم مرّر رابط المختبر كوسيط. يسجّل السكربت الدخول، ويعدّل السعر المرسل للسترة، ثم يحاول إتمام الشراء:
+Install the dependencies, then run the script with the lab URL as an argument. The script logs in, changes the submitted jacket price, and attempts to complete the purchase:
 
 ```bash
 python3 exploit.py https://YOUR-LAB-ID.web-security-academy.net
 ```
 
-إذا كنت تستخدم Burp Suite، عدّل إعدادات الـ proxy داخل الملف عند الحاجة. السكربت لم يتم تشغيله أو إرسال طلبات من خلاله أثناء التوثيق.
+If you use Burp Suite, adjust the proxy settings in the file when needed. The script was not executed and no lab requests were sent during documentation.
