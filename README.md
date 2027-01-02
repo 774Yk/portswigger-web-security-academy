@@ -236,3 +236,8 @@ My personal collection of PortSwigger Web Security Academy labs write-ups and pa
 - [Excessive trust in client-side controls](19-business-logic-vulnerabilities/lab-excessive-trust-client-side-controls/)
 - [High-level logic vulnerability](19-business-logic-vulnerabilities/lab-high-level-logic-vulnerability/)
 - [Inconsistent security controls](19-business-logic-vulnerabilities/lab-inconsistent-security-controls/)
+- [Flawed enforcement of business rules](19-business-logic-vulnerabilities/lab-flawed-enforcement-business-rules/)
+- [Low-level logic flaw](19-business-logic-vulnerabilities/lab-low-level-logic-flaw/)
+- [Inconsistent handling of exceptional input](19-business-logic-vulnerabilities/lab-inconsistent-handling-exceptional-input/)
+- [Weak isolation on dual-use endpoint](19-business-logic-vulnerabilities/lab-weak-isolation-dual-use-endpoint/)
+- [Insufficient workflow validation](19-business-logic-vulnerabilities/lab-insufficient-workflow-validation/)
